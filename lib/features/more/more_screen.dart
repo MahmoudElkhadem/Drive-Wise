@@ -3,7 +3,7 @@ import 'package:cars/core/utils/app_route.dart';
 import 'package:cars/core/utils/language_cubit.dart';
 import 'package:cars/core/widgets/double_text.dart';
 import 'package:cars/core/widgets/tools_card.dart';
-import 'package:cars/features/ui/more/custom_preferences.dart';
+import 'package:cars/features/more/custom_preferences.dart';
 import 'package:cars/l10n/app_localizations.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';

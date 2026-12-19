@@ -493,6 +493,264 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'A visual checklist is helpful, but a professional inspection is still recommended.'**
   String get visualChecklistIsHelpful;
+
+  /// No description provided for @checkTheCarsBodyAndExteriorCondition.
+  ///
+  /// In en, this message translates to:
+  /// **'Check the car\'s body and exterior condition'**
+  String get checkTheCarsBodyAndExteriorCondition;
+
+  /// No description provided for @bodyPanel.
+  ///
+  /// In en, this message translates to:
+  /// **'Body Panels'**
+  String get bodyPanel;
+
+  /// No description provided for @lookForDentsScratchesAndUnevenGaps.
+  ///
+  /// In en, this message translates to:
+  /// **'Look for dents, scratches and uneven gaps'**
+  String get lookForDentsScratchesAndUnevenGaps;
+
+  /// No description provided for @paintCondition.
+  ///
+  /// In en, this message translates to:
+  /// **'Paint condition'**
+  String get paintCondition;
+
+  /// No description provided for @checkFadingRepaintingAndColorMismatch.
+  ///
+  /// In en, this message translates to:
+  /// **'Check fading, repainting and color mismatch'**
+  String get checkFadingRepaintingAndColorMismatch;
+
+  /// No description provided for @glassLights.
+  ///
+  /// In en, this message translates to:
+  /// **'Glass & lights'**
+  String get glassLights;
+
+  /// No description provided for @inspectWindshieldWindows.
+  ///
+  /// In en, this message translates to:
+  /// **'Inspect windshield, windows and all lamps'**
+  String get inspectWindshieldWindows;
+
+  /// No description provided for @tiresWheels.
+  ///
+  /// In en, this message translates to:
+  /// **'Tires & wheels'**
+  String get tiresWheels;
+
+  /// No description provided for @checkTireWearWheelDamage.
+  ///
+  /// In en, this message translates to:
+  /// **'Check tire wear, cracks and wheel damage'**
+  String get checkTireWearWheelDamage;
+
+  /// No description provided for @checkTheCabin.
+  ///
+  /// In en, this message translates to:
+  /// **'Check the cabin, comfort and electrical features'**
+  String get checkTheCabin;
+
+  /// No description provided for @seatsUpholstery.
+  ///
+  /// In en, this message translates to:
+  /// **'Seats & upholstery'**
+  String get seatsUpholstery;
+
+  /// No description provided for @checkWearTearsStains.
+  ///
+  /// In en, this message translates to:
+  /// **'Check wear, tears, stains and seat adjustments'**
+  String get checkWearTearsStains;
+
+  /// No description provided for @dashBoardControls.
+  ///
+  /// In en, this message translates to:
+  /// **'Dashboard & controls'**
+  String get dashBoardControls;
+
+  /// No description provided for @inspectWarningLights.
+  ///
+  /// In en, this message translates to:
+  /// **'Inspect warning lights, buttons and instrument cluster'**
+  String get inspectWarningLights;
+
+  /// No description provided for @back.
+  ///
+  /// In en, this message translates to:
+  /// **'Back'**
+  String get back;
+
+  /// No description provided for @airConditioning.
+  ///
+  /// In en, this message translates to:
+  /// **'Air conditioning'**
+  String get airConditioning;
+
+  /// No description provided for @testCoolingFanSpeeds.
+  ///
+  /// In en, this message translates to:
+  /// **'Test cooling, heating, vents and fan speeds'**
+  String get testCoolingFanSpeeds;
+
+  /// No description provided for @windowsElectronics.
+  ///
+  /// In en, this message translates to:
+  /// **'Windows & electronics'**
+  String get windowsElectronics;
+
+  /// No description provided for @checkWindowsLocks.
+  ///
+  /// In en, this message translates to:
+  /// **'Check windows, locks, mirrors and audio system'**
+  String get checkWindowsLocks;
+
+  /// No description provided for @engineCondition.
+  ///
+  /// In en, this message translates to:
+  /// **'Engine Condition'**
+  String get engineCondition;
+
+  /// No description provided for @listenForUnusualNoise.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen for unusual noise, vibration or smoke'**
+  String get listenForUnusualNoise;
+
+  /// No description provided for @transmission.
+  ///
+  /// In en, this message translates to:
+  /// **'Transmission'**
+  String get transmission;
+
+  /// No description provided for @checkGearShifts.
+  ///
+  /// In en, this message translates to:
+  /// **'Check gear shifts, clutch and transmission response'**
+  String get checkGearShifts;
+
+  /// No description provided for @coolingFluids.
+  ///
+  /// In en, this message translates to:
+  /// **'Cooling & fluids'**
+  String get coolingFluids;
+
+  /// No description provided for @inspectCoolant.
+  ///
+  /// In en, this message translates to:
+  /// **'Inspect coolant, oil levels, leaks and hoses'**
+  String get inspectCoolant;
+
+  /// No description provided for @brakesSuspension.
+  ///
+  /// In en, this message translates to:
+  /// **'Brakes & suspension'**
+  String get brakesSuspension;
+
+  /// No description provided for @checkBrakingResponse.
+  ///
+  /// In en, this message translates to:
+  /// **'Check braking response, shocks and unusual sounds'**
+  String get checkBrakingResponse;
+
+  /// No description provided for @chassisRails.
+  ///
+  /// In en, this message translates to:
+  /// **'Chassis Rails'**
+  String get chassisRails;
+
+  /// No description provided for @lookForBendsCracks.
+  ///
+  /// In en, this message translates to:
+  /// **'Look for bends, cracks, welding or deformation'**
+  String get lookForBendsCracks;
+
+  /// No description provided for @pillarsStructure.
+  ///
+  /// In en, this message translates to:
+  /// **'Pillars & structure'**
+  String get pillarsStructure;
+
+  /// No description provided for @inspectA.
+  ///
+  /// In en, this message translates to:
+  /// **'Inspect A, B and C pillars for repairs or cuts'**
+  String get inspectA;
+
+  /// No description provided for @underbody.
+  ///
+  /// In en, this message translates to:
+  /// **'Underbody'**
+  String get underbody;
+
+  /// No description provided for @checkFloorPanels.
+  ///
+  /// In en, this message translates to:
+  /// **'Check floor panels, rust, corrosion and damage'**
+  String get checkFloorPanels;
+
+  /// No description provided for @accidentRepairSigns.
+  ///
+  /// In en, this message translates to:
+  /// **'Accident repair signs'**
+  String get accidentRepairSigns;
+
+  /// No description provided for @lookForUnevenSeams.
+  ///
+  /// In en, this message translates to:
+  /// **'Look for uneven seams, welds and replaced panels'**
+  String get lookForUnevenSeams;
+
+  /// No description provided for @registrationLicense.
+  ///
+  /// In en, this message translates to:
+  /// **'Registration license'**
+  String get registrationLicense;
+
+  /// No description provided for @checkValidity.
+  ///
+  /// In en, this message translates to:
+  /// **'Check validity, owner details and vehicle data'**
+  String get checkValidity;
+
+  /// No description provided for @vinChassisNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'VIN & chassis number'**
+  String get vinChassisNumber;
+
+  /// No description provided for @matchTheNumberWithOfficialDocuments.
+  ///
+  /// In en, this message translates to:
+  /// **'Match the chassis number with official documents'**
+  String get matchTheNumberWithOfficialDocuments;
+
+  /// No description provided for @engineNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Engine number'**
+  String get engineNumber;
+
+  /// No description provided for @verifyTheEngineNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Verify the engine number and any recorded changes'**
+  String get verifyTheEngineNumber;
+
+  /// No description provided for @ownership.
+  ///
+  /// In en, this message translates to:
+  /// **'Ownership & legal status'**
+  String get ownership;
+
+  /// No description provided for @reviewOwnership.
+  ///
+  /// In en, this message translates to:
+  /// **'Review ownership chain, fines and legal restrictions'**
+  String get reviewOwnership;
 }
 
 class _AppLocalizationsDelegate

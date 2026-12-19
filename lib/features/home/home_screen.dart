@@ -1,8 +1,8 @@
 import 'package:cars/core/utils/app_color.dart';
-import 'package:cars/features/ui/more/more_screen.dart';
-import 'package:cars/features/ui/discover/discover_screen.dart';
-import 'package:cars/features/ui/home/custom_home_body.dart';
-import 'package:cars/features/ui/save/save_screen.dart';
+import 'package:cars/features/discover/discover_screen.dart';
+import 'package:cars/features/home/custom_home_body.dart';
+import 'package:cars/features/more/more_screen.dart';
+import 'package:cars/features/save/save_screen.dart';
 import 'package:cars/l10n/app_localizations.dart';
 import 'package:flutter/material.dart';
 
@@ -43,8 +43,10 @@ class _HomeScreenState extends State<HomeScreen> {
               fontSize: 12,
               fontWeight: .bold,
             ),
+            unselectedItemColor: AppColor.white,
             unselectedLabelStyle: TextStyle(
               fontSize: 12,
+              color: AppColor.white
             ),
             showUnselectedLabels: true,
             items: [

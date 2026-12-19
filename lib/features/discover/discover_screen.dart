@@ -1,12 +1,14 @@
 import 'package:cars/core/utils/app_color.dart';
 import 'package:cars/core/widgets/car_card.dart';
+import 'package:cars/core/widgets/custom_search_field.dart';
 import 'package:cars/core/widgets/double_text.dart';
+import 'package:cars/features/discover/car_category_tap_bar.dart';
 import 'package:cars/l10n/app_localizations.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 
-class SaveScreen extends StatelessWidget {
-  const SaveScreen({super.key});
+class DiscoverScreen extends StatelessWidget {
+  const DiscoverScreen({super.key});
 
 
   @override
@@ -27,8 +29,8 @@ class SaveScreen extends StatelessWidget {
                 snap: false,
                 backgroundColor: AppColor.black,
                 title: DoubleText(
-                    largeText: AppLocalizations.of(context)!.savedCars,
-                    smallText: AppLocalizations.of(context)!.yourFavoriteCarsAllInOnePlace
+                    largeText: AppLocalizations.of(context)!.discoverCars,
+                    smallText: AppLocalizations.of(context)!.findTheCarThatFitsYourLife
                 )
             ),
             SliverToBoxAdapter(
@@ -37,16 +39,8 @@ class SaveScreen extends StatelessWidget {
                 crossAxisAlignment: .start,
                 children: [
                   SizedBox(),
-                  Align(
-                    child: Text(
-                      AppLocalizations.of(context)!.yourCollection,
-                      style: TextStyle(
-                        fontWeight: .bold,
-                        color: AppColor.white,
-                        fontSize: 18
-                      )
-                    ),
-                  ),
+                  CustomSearchField(),
+                  CarCategoryTabBar(),
                   CarCard(),
                   CarCard(),
                   CarCard(),

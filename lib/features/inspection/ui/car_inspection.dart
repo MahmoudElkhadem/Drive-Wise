@@ -1,7 +1,8 @@
 import 'package:cars/core/utils/app_color.dart';
+import 'package:cars/core/utils/app_route.dart';
 import 'package:cars/core/widgets/custom_elevated_button.dart';
 import 'package:cars/core/widgets/double_text.dart';
-import 'package:cars/features/ui/inspection/custom_inspection_widget.dart';
+import 'package:cars/features/inspection/ui/widgets/custom_inspection_widget.dart';
 import 'package:cars/l10n/app_localizations.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
@@ -69,7 +70,9 @@ class CarInspection extends StatelessWidget {
             SizedBox(),
 
             CustomElevatedButton(
-                onPressed: () {},
+                onPressed: () {
+                  Navigator.pushNamed(context, AppRoute.inspectionScreen);
+                },
                 icon: Icons.chevron_right,
                 title: AppLocalizations.of(context)!.startInspectionChecklist
             ),

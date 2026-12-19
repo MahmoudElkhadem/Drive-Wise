@@ -218,4 +218,155 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get visualChecklistIsHelpful =>
       'تُعد قائمة الفحص البصري مفيدة، لكن يظل إجراء فحص احترافي أمراً مستحسناً.';
+
+  @override
+  String get checkTheCarsBodyAndExteriorCondition =>
+      'افحص هيكل السيارة وحالتها الخارجية';
+
+  @override
+  String get bodyPanel => 'ألواح الهيكل';
+
+  @override
+  String get lookForDentsScratchesAndUnevenGaps =>
+      'ابحث عن الانبعاجات والخدوش والفجوات غير المتساوية';
+
+  @override
+  String get paintCondition => 'حالة الطلاء';
+
+  @override
+  String get checkFadingRepaintingAndColorMismatch =>
+      'تحقق من وجود بهتان، أو إعادة طلاء، أو عدم تطابق في الألوان';
+
+  @override
+  String get glassLights => 'زجاج وأضواء';
+
+  @override
+  String get inspectWindshieldWindows =>
+      'افحص الزجاج الأمامي والنوافذ وجميع المصابيح';
+
+  @override
+  String get tiresWheels => 'الإطارات والعجلات';
+
+  @override
+  String get checkTireWearWheelDamage =>
+      'تحقق من تآكل الإطارات، ووجود تشققات، وتضرر العجلات';
+
+  @override
+  String get checkTheCabin =>
+      'تحقَّق من المقصورة، ومستوى الراحة، والميزات الكهربائية';
+
+  @override
+  String get seatsUpholstery => 'المقاعد والتنجيد';
+
+  @override
+  String get checkWearTearsStains =>
+      'تحقق من وجود علامات تآكل أو تمزقات أو بقع، وافحص تعديلات المقاعد';
+
+  @override
+  String get dashBoardControls => 'لوحة التحكم وأدوات التحكم';
+
+  @override
+  String get inspectWarningLights =>
+      'افحص أضواء التحذير والأزرار ولوحة العدادات';
+
+  @override
+  String get back => 'رجوع';
+
+  @override
+  String get airConditioning => 'تكييف';
+
+  @override
+  String get testCoolingFanSpeeds =>
+      'اختبر التبريد والتدفئة وفتحات التهوية وسرعات المروحة';
+
+  @override
+  String get windowsElectronics => 'النوافذ والإلكترونيات';
+
+  @override
+  String get checkWindowsLocks =>
+      'تحقق من النوافذ والأقفال والمرايا ونظام الصوت';
+
+  @override
+  String get engineCondition => 'حالة المحرك';
+
+  @override
+  String get listenForUnusualNoise =>
+      'أنصت لأي ضجيج غير معتاد، أو اهتزاز، أو دخان';
+
+  @override
+  String get transmission => 'النقل';
+
+  @override
+  String get checkGearShifts =>
+      'تحقق من تبديلات التروس، والقابض (الكلاتش)، واستجابة ناقل الحركة';
+
+  @override
+  String get coolingFluids => 'التبريد والسوائل';
+
+  @override
+  String get inspectCoolant =>
+      'افحص مستويات سائل التبريد والزيت، وتحقق من وجود تسريبات أو مشاكل في الخراطيم';
+
+  @override
+  String get brakesSuspension => 'المكابح ونظام التعليق';
+
+  @override
+  String get checkBrakingResponse =>
+      'افحص استجابة الفرامل، والممتصات، والأصوات غير المعتادة';
+
+  @override
+  String get chassisRails => 'قضبان الهيكل';
+
+  @override
+  String get lookForBendsCracks =>
+      'ابحث عن أي انحناءات أو شقوق أو آثار لحام أو تشوهات';
+
+  @override
+  String get pillarsStructure => 'الركائز والهيكل';
+
+  @override
+  String get inspectA =>
+      'افحص الأعمدة A وB وC بحثاً عن أي إصلاحات أو عمليات قص';
+
+  @override
+  String get underbody => 'الهيكل السفلي';
+
+  @override
+  String get checkFloorPanels =>
+      'افحص ألواح الأرضية بحثاً عن الصدأ أو التآكل أو التلف';
+
+  @override
+  String get accidentRepairSigns => 'لافتات إصلاح آثار الحوادث';
+
+  @override
+  String get lookForUnevenSeams =>
+      'ابحث عن درزات غير منتظمة، ولحامات، وألواح تم استبدالها';
+
+  @override
+  String get registrationLicense => 'رخصة التسجيل';
+
+  @override
+  String get checkValidity =>
+      'تحقق من الصلاحية، وتفاصيل المالك، وبيانات المركبة';
+
+  @override
+  String get vinChassisNumber => 'رقم تعريف المركبة (VIN) ورقم الهيكل';
+
+  @override
+  String get matchTheNumberWithOfficialDocuments =>
+      'طابق رقم الهيكل مع الوثائق الرسمية';
+
+  @override
+  String get engineNumber => 'رقم المحرك';
+
+  @override
+  String get verifyTheEngineNumber =>
+      'تحقَّق من رقم المحرك وأي تغييرات مُسجَّلة';
+
+  @override
+  String get ownership => 'الملكية والوضع القانوني';
+
+  @override
+  String get reviewOwnership =>
+      'راجع سلسلة الملكية، والغرامات، والقيود القانونية';
 }

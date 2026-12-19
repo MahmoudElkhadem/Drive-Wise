@@ -3,7 +3,14 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 
 class ToolsCard extends StatelessWidget {
-  const ToolsCard({super.key, required this.title, required this.subTitle, this.icon,this.isMorePage = false, this.onTap});
+  const ToolsCard({
+    super.key,
+    required this.title,
+    required this.subTitle,
+    this.icon,
+    this.isMorePage = false,
+    this.onTap
+  });
 
 
   final String title;
@@ -44,6 +51,7 @@ class ToolsCard extends StatelessWidget {
               children: [
                 Text(
                   title,
+                  overflow: TextOverflow.ellipsis,
                   style: TextStyle(
                       color: AppColor.white,
                       fontSize: 14,
@@ -52,6 +60,7 @@ class ToolsCard extends StatelessWidget {
                 ),
                 Text(
                   subTitle,
+                  overflow: TextOverflow.ellipsis,
                   style: TextStyle(
                       color: AppColor.lightGrey,
                       fontSize: 12,

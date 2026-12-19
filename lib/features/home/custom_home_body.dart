@@ -2,7 +2,7 @@ import 'package:cars/core/utils/app_color.dart';
 import 'package:cars/core/utils/app_route.dart';
 import 'package:cars/core/widgets/car_card.dart';
 import 'package:cars/core/widgets/custom_app_bar.dart';
-import 'package:cars/core/widgets/custom_text_field.dart';
+import 'package:cars/core/widgets/custom_search_field.dart';
 import 'package:cars/core/widgets/discover_card.dart';
 import 'package:cars/core/widgets/double_text.dart';
 import 'package:cars/core/widgets/tools_card.dart';

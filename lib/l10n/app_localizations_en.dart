@@ -221,4 +221,152 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get visualChecklistIsHelpful =>
       'A visual checklist is helpful, but a professional inspection is still recommended.';
+
+  @override
+  String get checkTheCarsBodyAndExteriorCondition =>
+      'Check the car\'s body and exterior condition';
+
+  @override
+  String get bodyPanel => 'Body Panels';
+
+  @override
+  String get lookForDentsScratchesAndUnevenGaps =>
+      'Look for dents, scratches and uneven gaps';
+
+  @override
+  String get paintCondition => 'Paint condition';
+
+  @override
+  String get checkFadingRepaintingAndColorMismatch =>
+      'Check fading, repainting and color mismatch';
+
+  @override
+  String get glassLights => 'Glass & lights';
+
+  @override
+  String get inspectWindshieldWindows =>
+      'Inspect windshield, windows and all lamps';
+
+  @override
+  String get tiresWheels => 'Tires & wheels';
+
+  @override
+  String get checkTireWearWheelDamage =>
+      'Check tire wear, cracks and wheel damage';
+
+  @override
+  String get checkTheCabin =>
+      'Check the cabin, comfort and electrical features';
+
+  @override
+  String get seatsUpholstery => 'Seats & upholstery';
+
+  @override
+  String get checkWearTearsStains =>
+      'Check wear, tears, stains and seat adjustments';
+
+  @override
+  String get dashBoardControls => 'Dashboard & controls';
+
+  @override
+  String get inspectWarningLights =>
+      'Inspect warning lights, buttons and instrument cluster';
+
+  @override
+  String get back => 'Back';
+
+  @override
+  String get airConditioning => 'Air conditioning';
+
+  @override
+  String get testCoolingFanSpeeds =>
+      'Test cooling, heating, vents and fan speeds';
+
+  @override
+  String get windowsElectronics => 'Windows & electronics';
+
+  @override
+  String get checkWindowsLocks =>
+      'Check windows, locks, mirrors and audio system';
+
+  @override
+  String get engineCondition => 'Engine Condition';
+
+  @override
+  String get listenForUnusualNoise =>
+      'Listen for unusual noise, vibration or smoke';
+
+  @override
+  String get transmission => 'Transmission';
+
+  @override
+  String get checkGearShifts =>
+      'Check gear shifts, clutch and transmission response';
+
+  @override
+  String get coolingFluids => 'Cooling & fluids';
+
+  @override
+  String get inspectCoolant => 'Inspect coolant, oil levels, leaks and hoses';
+
+  @override
+  String get brakesSuspension => 'Brakes & suspension';
+
+  @override
+  String get checkBrakingResponse =>
+      'Check braking response, shocks and unusual sounds';
+
+  @override
+  String get chassisRails => 'Chassis Rails';
+
+  @override
+  String get lookForBendsCracks =>
+      'Look for bends, cracks, welding or deformation';
+
+  @override
+  String get pillarsStructure => 'Pillars & structure';
+
+  @override
+  String get inspectA => 'Inspect A, B and C pillars for repairs or cuts';
+
+  @override
+  String get underbody => 'Underbody';
+
+  @override
+  String get checkFloorPanels =>
+      'Check floor panels, rust, corrosion and damage';
+
+  @override
+  String get accidentRepairSigns => 'Accident repair signs';
+
+  @override
+  String get lookForUnevenSeams =>
+      'Look for uneven seams, welds and replaced panels';
+
+  @override
+  String get registrationLicense => 'Registration license';
+
+  @override
+  String get checkValidity => 'Check validity, owner details and vehicle data';
+
+  @override
+  String get vinChassisNumber => 'VIN & chassis number';
+
+  @override
+  String get matchTheNumberWithOfficialDocuments =>
+      'Match the chassis number with official documents';
+
+  @override
+  String get engineNumber => 'Engine number';
+
+  @override
+  String get verifyTheEngineNumber =>
+      'Verify the engine number and any recorded changes';
+
+  @override
+  String get ownership => 'Ownership & legal status';
+
+  @override
+  String get reviewOwnership =>
+      'Review ownership chain, fines and legal restrictions';
 }
